@@ -1,5 +1,9 @@
 # APG - an **A**BNF **P**arser **G**enerator
 
+**Package moved:** The current version of `apg-esm` is published as `@ldthomas/apg-esm`. Please use the scoped package for new installations.
+
+`npm install @ldthomas/apg-esm`
+
 ## apg-esm
 
 `apg-esm` updates [apg-js](https://www.npmjs.com/package/apg-js) in a number of significant ways.
