@@ -1,6 +1,6 @@
 # APG - an **A**BNF **P**arser **G**enerator
 
-`@ldthomas/apg-esm`
+## @ldthomas/apg-esm
 
 `@ldthomas/apg-esm` is the scoped npm package for APG, previously published as `apg-esm`.
 
