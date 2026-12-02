@@ -66,7 +66,7 @@ export default function commandLine(args: string[]): Config {
     return help;
   };
   const version = (): string => {
-    const v = 'apg-esm, version 1.0.0';
+    const v = '@ldthomas/apg-esm, version 1.1.8';
     const c = 'Copyright (c) 2026 Lowell D. Thomas';
     const l = 'MIT License';
     return `${v}\n${c}\n${l}\n`;
