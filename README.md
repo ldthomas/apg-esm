@@ -1,15 +1,15 @@
 # APG - an **A**BNF **P**arser **G**enerator
 
-**Package moved:** The current version of `apg-esm` is published as `@ldthomas/apg-esm`. Please use the scoped package for new installations.
+`@ldthomas/apg-esm`
+
+`@ldthomas/apg-esm` is the scoped npm package for APG, previously published as `apg-esm`.
 
 `npm install @ldthomas/apg-esm`
 
-## apg-esm
+It continues the development of apg-js, introducing a number of significant improvements:
 
-`apg-esm` updates [apg-js](https://www.npmjs.com/package/apg-js) in a number of significant ways.
-
-- Uses the more modern ESM module system
-- Has been converted to strictly typed TypeScript
+- Uses the modern ESM module system
+- Is written in strictly typed TypeScript
 - Has been refactored for clarity and maintainability
 - Removes the `apg-exp` pattern-matching engine and its significant overhead
 - Simplifies the parse tree trace with simple text output, removing HTML file presentation
