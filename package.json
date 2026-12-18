@@ -1,8 +1,8 @@
 {
   "name": "@ldthomas/apg-esm",
-  "version": "1.1.7",
+  "version": "1.1.9",
   "type": "module",
-  "description": "TypeScript APG, an ABNF Parser Generator",
+  "description": "TypeScript & ESM APG, an ABNF Parser Generator",
   "main": "dist/index.js",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
